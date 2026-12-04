@@ -1,0 +1,15 @@
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" routerLink="/"><span class="simbolo">▲</span><span>{{ titulo() }}<small>Club de Montaña Cumbre</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a routerLink="/" routerLinkActive="activa" [routerLinkActiveOptions]="{exact:true}">Inicio</a>
+      <a routerLink="/senderos" routerLinkActive="activa">Senderos</a>
+      <a routerLink="/favoritos" routerLinkActive="activa">Favoritos ({{ favoritos.total() }})</a>
+      <a routerLink="/guia" routerLinkActive="activa">Seguridad</a>
+      <a routerLink="/contacto" routerLinkActive="activa">Contacto</a>
+      <a routerLink="/admin" routerLinkActive="activa">Panel</a>
+    </nav>
+  </div>
+</header>
+<main class="contenedor contenido"><router-outlet /></main>
+<app-pie-club [club]="club()" [anio]="anio()" />

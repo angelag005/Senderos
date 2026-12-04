@@ -1,0 +1,10 @@
+.cabecera{background:#123b32;color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 15px #102c251f}
+.barra{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:.65rem;color:white;text-decoration:none;font:800 1.2rem Manrope}
+.marca small{display:block;font:400 .7rem 'DM Sans';opacity:.8}
+.simbolo{font-size:2rem;color:#b7d98c}
+nav{display:flex;gap:.35rem;flex-wrap:wrap}
+nav a{color:#e7f0e9;text-decoration:none;padding:.55rem .7rem;border-radius:8px;font-size:.9rem}
+nav a.activa,nav a:hover{background:#ffffff20;color:white}
+.contenido{min-height:70vh;padding-top:2rem;padding-bottom:2rem}
+@media(max-width:650px){.barra{align-items:flex-start}nav{width:100%}nav a{padding:.4rem}}
